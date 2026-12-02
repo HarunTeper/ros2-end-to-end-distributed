@@ -24,7 +24,7 @@ This document is organized as follows:
 
 ## (Option 1) How to setup the VM
 
-- Please download the [zip file](https://tu-dortmund.sciebo.de/s/1S6foIpL1Mhk9L5), which contains the virtual disk and the machine description.
+- Please download the [zip file](https://doi.org/10.5281/zenodo.24755017), which contains the virtual disk and the machine description.
 
 - Install VirtualBox https://www.virtualbox.org/.
 
